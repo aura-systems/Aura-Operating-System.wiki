@@ -1,1 +1,1 @@
-Welcome to the Alve Operating System wiki!
+You can find all documentation here: https://alve-os.github.io
