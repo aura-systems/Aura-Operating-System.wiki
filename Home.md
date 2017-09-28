@@ -1,1 +1,1 @@
-You can find all documentation here: https://alve-os.github.io
+You can find all documentation here: https://github.com/aura-systems/Aura-Operating-System/blob/master/README.md
