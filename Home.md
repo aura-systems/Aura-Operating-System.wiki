@@ -1,4 +1,4 @@
-Hey! 👋
+Welcome on board! 👋
 
 Thanks for being there and looking into our project! 
 AuraOS is an operating system in C# based on the Cosmos Kernel created by Valentin CHARBONNIER and Alexy DA CRUZ.
