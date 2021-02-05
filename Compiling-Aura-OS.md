@@ -1,4 +1,4 @@
-First, clone [our modified version of Cosmos](https://github.com/aura-systems/Cosmos) and all of the required repositories, run the "install-VS2017.bat" file in the Cosmos folder and wait until the installation is done. 
+First, clone [our modified version of Cosmos](https://github.com/aura-systems/Cosmos) and all of the required repositories, run the "install-VS2019.bat" file in the Cosmos folder and wait until the installation is done. 
 Required repositories :
 - Aura OS
 - Common
