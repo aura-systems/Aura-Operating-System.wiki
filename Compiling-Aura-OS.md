@@ -7,10 +7,10 @@ Required repositories :
 - XSharp
 
 Pre-requisites :
-- Latest version of VS 2019
-- .NET Core SDK 2.1
+- Visual Studio 2019
+- .NET Core SDK 2.1 or upper
 - Inno Setup
-- Visual Studio 2019 Workload: Visual Studio Extension Development
+- Visual Studio 2019 Workload: Visual Studio Extension Development,.Net Core Cross-platform Development
 
 You need to put all of the cloned repositories in the same folder, like that :
 ![image](https://user-images.githubusercontent.com/5628290/50374613-0aebe600-05f1-11e9-823b-778b4e23bd33.png)
