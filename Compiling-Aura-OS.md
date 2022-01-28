@@ -1,6 +1,6 @@
 First, clone [our modified version of Cosmos](https://github.com/aura-systems/Cosmos) and all of the required repositories, run the "install-VS2019.bat" file in the Cosmos folder and wait until the installation is done. 
 
-**IMPORTANT: **You need install .NET Framework 4.8 Developer pack before you compile aura!
+**IMPORTANT**:You need install .NET Framework 4.8 Developer pack and .NET 5.0 before you compile aura!  
 
 Required repositories :
 
@@ -30,4 +30,6 @@ If you have an error like "A project with an Output type of Class Library cannot
 
 
 
-P.S. If you get a error message like 'MSB3202', try copy ".\IL2CPU\source\IL2CPU.Debug.Symbols.Net48\IL2CPU.Debug.Symbols.Net48.csproj" into ".\IL2CPU\source\IL2CPU.Debug.Symbols\\".
+P.S. 
+  If you get an error message like 'MSB3202', try copy ".\IL2CPU\source\IL2CPU.Debug.Symbols.Net48\IL2CPU.Debug.Symbols.Net48.csproj" into ".\IL2CPU\source\IL2CPU.Debug.Symbols\\".
+  If you get an error message like 'project.json' or 'NETSDK1005', that is Cosmos's problem. Just try again and again until it passed.
