@@ -1,5 +1,9 @@
 First, clone [our modified version of Cosmos](https://github.com/aura-systems/Cosmos) and all of the required repositories, run the "install-VS2019.bat" file in the Cosmos folder and wait until the installation is done. 
+
+**IMPORTANT: **You need install .NET Framework 4.8 Developer pack before you compile aura!
+
 Required repositories :
+
 - Aura OS
 - Common
 - Cosmos
@@ -7,6 +11,7 @@ Required repositories :
 - XSharp
 
 Pre-requisites :
+
 - Visual Studio 2019
 - .NET Core SDK 2.1 or upper
 - Inno Setup
@@ -22,3 +27,7 @@ Now clone [this repository](https://github.com/aura-systems/Aura-Operating-Syste
 Firstly, you have to build the Aura_Plugs project and after that you will be able to build the project Aura_OS.
 
 If you have an error like "A project with an Output type of Class Library cannot be started directly", right click on "Aura_OSBoot" and select "Set as startup project", now click again on "build"!
+
+
+
+P.S. If you get a error message like 'MSB3202', try copy ".\IL2CPU\source\IL2CPU.Debug.Symbols.Net48\IL2CPU.Debug.Symbols.Net48.csproj" into ".\IL2CPU\source\IL2CPU.Debug.Symbols\\".
