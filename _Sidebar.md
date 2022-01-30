@@ -5,3 +5,5 @@
 [🌼 Try Aura](https://github.com/aura-systems/Aura-Operating-System/wiki/Try-AuraOS)
 
 [🏗️ Build Aura](https://github.com/aura-systems/Aura-Operating-System/wiki/Compiling-Aura-OS)
+
+[🏗️ 简体中文 | 编译 Aura](https://github.com/aura-systems/Aura-Operating-System/wiki/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%7C-%E7%BC%96%E8%AF%91Aura-OS)
