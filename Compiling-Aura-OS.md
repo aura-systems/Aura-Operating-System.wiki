@@ -1,4 +1,4 @@
-First, clone [our modified version of Cosmos](https://github.com/aura-systems/Cosmos) and all of the required repositories, run the "install-VS2019.bat" file in the Cosmos folder and wait until the installation is done. 
+First, clone [Cosmos](https://github.com/CosmosOS/Cosmos) and all of the required repositories, run the "install-VS2022.bat" file in the Cosmos folder and wait until the installation is done. 
 
 **IMPORTANT**:You need install .NET Framework 4.8 Developer pack and .NET 5.0 before you compile aura!  
 
@@ -12,10 +12,9 @@ Required repositories :
 
 Pre-requisites :
 
-- Visual Studio 2019
-- .NET Core SDK 2.1 or upper
-- Inno Setup
-- Visual Studio 2019 Workload: Visual Studio Extension Development,.Net Core Cross-platform Development
+- Visual Studio 2022
+- .NET SDK
+- Visual Studio 2022 Workload: Visual Studio Extension Development,.Net Core Cross-platform Development
 
 You need to put all of the cloned repositories in the same folder, like that :
 ![image](https://user-images.githubusercontent.com/5628290/50374613-0aebe600-05f1-11e9-823b-778b4e23bd33.png)
