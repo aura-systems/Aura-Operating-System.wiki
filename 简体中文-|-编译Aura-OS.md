@@ -1,6 +1,6 @@
-  首先，克隆 [我们魔改过的Cosmos](https://github.com/aura-systems/Cosmos) 以及下列的git库（可以在aura-systems里找到）,然后在Cosmos文件夹内运行"install-VS2019.bat"，之后等待其完成即可。
+  首先，克隆 [Cosmos](https://github.com/CosmosOS/Cosmos) 以及下列的git库（可以在aura-systems里找到）,然后在Cosmos文件夹内运行"install-VS2022.bat"，之后等待其完成即可。
 
-**注意**: 在编译Aura前你需要安装.NET Framework 4.8 Developer Pack  和.NET 5.0
+**注意**: 在编译Aura前你需要安装.NET 6.0
 
 需要的存储库 :
 
@@ -12,10 +12,10 @@
 
 前置要求 :
 
-- Visual Studio 2019
-- .NET Core SDK 2.1 或者更高
+- Visual Studio 2022
+- .NET SDK
 - Inno Setup
-- Visual Studio 2019 工作负载: Visual Studio 扩展开发；.Net Core 跨平台开发
+- Visual Studio 2022 工作负载: Visual Studio 扩展开发；.Net Core 跨平台开发
 
   你需要将这些存储库放在一个文件夹内，如下图所示 :
 ![image](https://user-images.githubusercontent.com/5628290/50374613-0aebe600-05f1-11e9-823b-778b4e23bd33.png)
