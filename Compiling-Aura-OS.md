@@ -1,6 +1,6 @@
 First, clone [Cosmos](https://github.com/CosmosOS/Cosmos) and all of the required repositories, run the "install-VS2022.bat" file in the Cosmos folder and wait until the installation is done. 
 
-**IMPORTANT**:You need install .NET Framework 4.8 Developer pack and .NET 5.0 before you compile aura!  
+**IMPORTANT**:You need install .NET 6 before you compile aura!  
 
 Required repositories :
 
